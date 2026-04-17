@@ -1,0 +1,2 @@
+# No external dependencies — pure Python 3.10+
+# sympy is no longer needed (replaced by custom extended_gcd implementation)
